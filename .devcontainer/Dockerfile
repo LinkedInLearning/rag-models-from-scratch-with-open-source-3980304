@@ -16,6 +16,7 @@ ENV LC_ALL=en_US.UTF-8
 # Install tools and dependencies
 RUN apt-get update && apt-get install -y \
     curl \
+    zstd \
     gnupg \
     ca-certificates \
     lsb-release \
